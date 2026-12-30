@@ -1,0 +1,2 @@
+-- CLI seed is preferred; this file documents expected first-admin fields.
+-- Create through: php database/seed_admin.php "Admin Name" admin@example.test

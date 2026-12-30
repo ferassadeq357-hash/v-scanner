@@ -1,0 +1,3 @@
+-- Remove legacy 2FA columns after the application has been updated to password-only login.
+SET @sql := IF((SELECT COUNT(*) FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='users' AND column_name='google2fa_enabled')>0, 'ALTER TABLE users DROP COLUMN google2fa_enabled', 'SELECT 1'); PREPARE s FROM @sql; EXECUTE s; DEALLOCATE PREPARE s;
+SET @sql := IF((SELECT COUNT(*) FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='users' AND column_name='google2fa_secret')>0, 'ALTER TABLE users DROP COLUMN google2fa_secret', 'SELECT 1'); PREPARE s FROM @sql; EXECUTE s; DEALLOCATE PREPARE s;

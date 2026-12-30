@@ -1,0 +1,5 @@
+<?php
+// INTENTIONALLY VULNERABLE DEMO ONLY. Run locally with the scanner's Lab mode enabled.
+$pdo=new PDO('sqlite:'.__DIR__.'/lab.sqlite');$pdo->exec('CREATE TABLE IF NOT EXISTS demo_items(id INTEGER PRIMARY KEY, name TEXT)');$pdo->exec("INSERT OR IGNORE INTO demo_items(id,name) VALUES(1,'demo')");
+$id=$_GET['id']??'1';$stmt=$pdo->query("SELECT name FROM demo_items WHERE id = '$id'");$row=$stmt?$stmt->fetch(PDO::FETCH_ASSOC):false;
+?><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Authorized scanner lab</title><link rel="stylesheet" href="../assets/assets/css/theme.css?v=2"></head><body class="lab-demo"><h1>V-Scanner local test lab</h1><p>SQL demo result: <?=htmlspecialchars($row['name']??'no result',ENT_QUOTES,'UTF-8')?></p><p>Reflected demo: <?= $_GET['q']??'' ?></p><form><input name="id" value="1"><input name="q"><button>Try demo</button></form><script src="../assets/js/theme.js?v=2" defer></script></body></html>

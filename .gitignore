@@ -1,0 +1,9 @@
+/vendor/
+*.csv
+*.sqlite
+*.joblib
+__pycache__/
+*.pyc
+.env
+*.log
+*_backup.sql

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 190" role="img" aria-labelledby="title">
+  <title id="title">UTHM — Universiti Tun Hussein Onn Malaysia</title>
+  <g transform="translate(4 9)">
+    <path d="M8 5h112l-6 91q-5 35-50 57Q19 131 14 96Z" fill="#303487" stroke="#b9bdc9" stroke-width="3"/>
+    <path d="M14 11h100l-5 82q-4 29-45 49Q23 122 19 93Z" fill="#303487" stroke="#f4f5fb" stroke-width="2"/>
+    <circle cx="64" cy="59" r="38" fill="#ed1c2e"/>
+    <circle cx="64" cy="48" r="14" fill="#fff"/>
+    <circle cx="64" cy="48" r="10" fill="#303487"/>
+    <path d="M58 48q6-8 12 0t-12 0" fill="none" stroke="#fff" stroke-width="1.5"/>
+    <g stroke="#303487" stroke-width="2" fill="#fff" stroke-linejoin="round">
+      <path d="m27 62 37-21 37 21-37 22z"/>
+      <path d="m25 72 39 22 39-22-5 8-34 19-34-19z"/>
+      <path d="m27 86 37 21 37-21-7 10-30 17-30-17z"/>
+    </g>
+    <path d="m40 113 24 14 24-14H76l-12 7-12-7zM64 120v14m-11-2-15 13h17l9-8 9 8h17l-15-13" fill="#fff"/>
+  </g>
+  <text x="137" y="92" fill="#777de0" font-family="Georgia,'Times New Roman',serif" font-size="91" font-weight="700" letter-spacing="-3">UTHM</text>
+  <text x="640" y="123" fill="#ed1c2e" font-family="Tahoma,Arial,sans-serif" font-size="24" text-anchor="end" direction="rtl" unicode-bidi="bidi-override">اونيۏرسيتي تون حسين اون مليسيا</text>
+  <text x="139" y="151" fill="#9ba2ef" font-family="Georgia,'Times New Roman',serif" font-size="19">Universiti Tun Hussein Onn Malaysia</text>
+</svg>
